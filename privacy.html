@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — pHuse ABG Analyzer</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f6f8fa;
+      --card: #ffffff;
+      --border: #d8e1e8;
+      --text: #0f2b43;
+      --muted: #52677a;
+      --accent: #0f62fe;
+      --banner-bg: #eaf2ff;
+      --banner-text: #103260;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b141d;
+        --card: #12202d;
+        --border: #24384c;
+        --text: #eef4fa;
+        --muted: #9eb3c7;
+        --accent: #6ea8fe;
+        --banner-bg: #172b42;
+        --banner-text: #d7e7ff;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 16px;
+      font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    main {
+      max-width: 680px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 28px;
+    }
+    .back {
+      display: inline-block;
+      margin-bottom: 14px;
+      font-size: 13px;
+      color: var(--accent);
+      text-decoration: none;
+    }
+    h1 {
+      margin: 0 0 4px;
+      font-size: 26px;
+      letter-spacing: -0.02em;
+    }
+    .meta {
+      margin: 0 0 18px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .banner {
+      background: var(--banner-bg);
+      color: var(--banner-text);
+      border-radius: 12px;
+      padding: 14px 16px;
+      font-size: 14px;
+      margin-bottom: 22px;
+    }
+    h2 {
+      margin: 22px 0 8px;
+      font-size: 17px;
+      color: var(--accent);
+    }
+    p {
+      margin: 0 0 12px;
+      font-size: 14.5px;
+      color: var(--muted);
+    }
+    p strong { color: var(--text); }
+    a { color: var(--accent); }
+    footer {
+      margin-top: 24px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <a class="back" href="./index.html">&larr; pHuse Legal &amp; Support</a>
+    <h1>Privacy Policy</h1>
+    <p class="meta">pHuse ABG Analyzer (<code>com.phuse.abganalyzer</code>) · Effective Date: December 2026</p>
+
+    <div class="banner">
+      ABG reports stay on your device by default. Your name, email, and photo are never saved in our database.
+    </div>
+
+    <h2>1. Contact</h2>
+    <p>
+      pHuse ABG Analyzer is developed by Altuğ Kanbakan. For privacy questions or data requests, email
+      <a href="mailto:drkanbakan@outlook.com">drkanbakan@outlook.com</a>.
+    </p>
+
+    <h2>2. Data &amp; Storage</h2>
+    <p>
+      <strong>On-Device Reports (Default):</strong> Entered blood gas values, Boston Method calculations,
+      and optional AI summaries stay in private storage on your device. Camera and OCR images are processed
+      locally on-device and are never uploaded to our servers.
+    </p>
+    <p>
+      <strong>Optional Cloud Sync (Off by Default):</strong> Only if you explicitly turn Cloud Report Sync
+      on in Options are anonymized numeric ABG results saved to our cloud database for multi-device access.
+      Turning Cloud Sync off immediately deletes all cloud-stored report copies.
+    </p>
+    <p>
+      <strong>Account &amp; Trial Tracking:</strong> Sign-in uses Google via Firebase Authentication. Your
+      name, email address, and profile photo are not saved in our cloud database. We store only an anonymous
+      user ID, subscription status and free AI counters (5 free AI briefs), and an irreversible one-way
+      account hash to prevent repeat free-trial resets.
+    </p>
+    <p>
+      <strong>Optional AI Analysis:</strong> When you request an AI clinical brief, only anonymized numeric
+      ABG parameters and your brief clinical note are sent securely to generate an educational summary.
+      Never enter patient names, medical record numbers, or other personally identifiable information.
+    </p>
+    <p>
+      <strong>Subscriptions &amp; Payments:</strong> Pro subscriptions are processed exclusively by Google
+      Play Billing. pHuse never collects or stores your payment card or billing address; only purchase
+      verification tokens are used to sync your active plan.
+    </p>
+
+    <h2>3. No Ads or Cross-App Tracking</h2>
+    <p>
+      pHuse does not include advertising SDKs or cross-app trackers. Only standard app security verification
+      (Firebase App Check) and daily AI rate limits are used.
+    </p>
+
+    <h2>4. Retention &amp; Deletion</h2>
+    <p>
+      Local reports remain on your device until you clear them or uninstall the app. Cloud-synced reports
+      are erased immediately when you turn Cloud Sync off or delete your account.
+    </p>
+    <p>
+      You can permanently delete your account and associated data anytime in the app via
+      <strong>Account &amp; Subscription &rarr; Delete Account &amp; All Data</strong>, or follow our
+      <a href="./delete-account.html">Account &amp; Data Deletion page</a>. Active subscriptions must be
+      cancelled separately in Google Play.
+    </p>
+
+    <h2>5. Your Controls</h2>
+    <p>
+      You can export reports as JSON, disable Cloud Sync, or permanently delete your account directly inside
+      the app. For additional help, email <a href="mailto:drkanbakan@outlook.com">drkanbakan@outlook.com</a>.
+    </p>
+
+    <footer>
+      Medical Disclaimer: pHuse ABG Analyzer is an educational and clinical reference tool for healthcare
+      professionals and does not replace independent clinical judgment or formal medical diagnosis.
+    </footer>
+  </main>
+</body>
+</html>
