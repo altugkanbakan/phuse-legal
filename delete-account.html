@@ -1,147 +1,66 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Account &amp; Data Deletion — pHuse ABG Analyzer</title>
-  <style>
-    :root {
-      color-scheme: light dark;
-      --bg: #f6f8fa;
-      --card: #ffffff;
-      --border: #d8e1e8;
-      --text: #0f2b43;
-      --muted: #52677a;
-      --accent: #0f62fe;
-      --warn-bg: #fff4e5;
-      --warn-text: #663c00;
-    }
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --bg: #0b141d;
-        --card: #12202d;
-        --border: #24384c;
-        --text: #eef4fa;
-        --muted: #9eb3c7;
-        --accent: #6ea8fe;
-        --warn-bg: #362511;
-        --warn-text: #ffd699;
-      }
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      padding: 32px 16px;
-      font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.65;
-    }
-    main {
-      max-width: 680px;
-      margin: 0 auto;
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 18px;
-      padding: 28px;
-    }
-    .back {
-      display: inline-block;
-      margin-bottom: 14px;
-      font-size: 13px;
-      color: var(--accent);
-      text-decoration: none;
-    }
-    h1 {
-      margin: 0 0 4px;
-      font-size: 26px;
-      letter-spacing: -0.02em;
-    }
-    .meta {
-      margin: 0 0 18px;
-      font-size: 13px;
-      color: var(--muted);
-    }
-    h2 {
-      margin: 22px 0 8px;
-      font-size: 17px;
-      color: var(--accent);
-    }
-    p, li {
-      font-size: 14.5px;
-      color: var(--muted);
-    }
-    ol, ul {
-      padding-left: 20px;
-      margin: 8px 0 14px;
-    }
-    li { margin-bottom: 6px; }
-    strong { color: var(--text); }
-    .notice {
-      background: var(--warn-bg);
-      color: var(--warn-text);
-      border-radius: 12px;
-      padding: 14px 16px;
-      font-size: 14px;
-      margin: 18px 0;
-    }
-    a { color: var(--accent); }
-    footer {
-      margin-top: 24px;
-      padding-top: 16px;
-      border-top: 1px solid var(--border);
-      font-size: 12.5px;
-      color: var(--muted);
-    }
-  </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Account &amp; Data Deletion · pHuse</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <main>
-    <a class="back" href="./index.html">&larr; pHuse Legal &amp; Support</a>
-    <h1>Account &amp; Data Deletion</h1>
-    <p class="meta">pHuse ABG Analyzer (<code>com.phuse.abganalyzer</code>) · Developer: Kırmızı Alan Lab</p>
+<main>
+  <div class="head"><a href="index.html">pHuse · Legal</a><span>Data Deletion</span></div>
 
-    <h2>Option 1: Instant In-App Deletion (Recommended)</h2>
-    <p>You can permanently delete your pHuse account and all associated data immediately inside the Android app:</p>
-    <ol>
-      <li>Open <strong>pHuse ABG Analyzer</strong> and sign in with your Google account.</li>
-      <li>Tap the <strong>Account</strong> icon in the top-right corner to open <strong>Account &amp; Subscription</strong>.</li>
-      <li>Scroll to <strong>Privacy &amp; Account Data</strong> and tap <strong>Delete Account &amp; All Data</strong>.</li>
-      <li>Confirm permanent deletion (Google re-authentication may be requested for security).</li>
-    </ol>
+  <h1>Account &amp; Data Deletion</h1>
+  <p class="dek">How to delete your pHuse ABG Analyzer account and what is removed.</p>
+  <p class="meta">App: pHuse ABG Analyzer (<code>com.phuse.abganalyzer</code>) · Developer: Altuğ Kanbakan · Kırmızı Alan Lab</p>
 
-    <h2>Option 2: Request Deletion Without Installing the App</h2>
+  <h2><span class="n">1</span>In the app (immediate)</h2>
+  <ol>
+    <li>Open pHuse and sign in.</li>
+    <li>Tap the account icon (top right) to open <strong>Account &amp; Subscription</strong>.</li>
+    <li>Under <strong>Privacy &amp; Account Data</strong>, tap <strong>Delete Account &amp; All Data</strong>.</li>
+    <li>Confirm. Google may ask you to sign in again.</li>
+  </ol>
+
+  <h2><span class="n">2</span>By email (without the app)</h2>
+  <p>
+    Email <a href="mailto:iletisim.kirmizialan@gmail.com?subject=pHuse%20account%20deletion">iletisim.kirmizialan@gmail.com</a>
+    from the Google address you signed in with, subject <strong>“pHuse account deletion”</strong>. We delete
+    the account within 30 days and confirm by email. Reports saved on a device can only be removed on that
+    device; uninstalling the app removes them.
+  </p>
+
+  <h2><span class="n">3</span>Remove cloud reports only</h2>
+  <p>
+    Go to <strong>Options → Cloud Report Sync</strong> and turn it off. Every cloud copy of your reports is
+    deleted at once; reports on the device stay.
+  </p>
+
+  <h2><span class="n">4</span>What is deleted and what is kept</h2>
+  <div class="scroll">
+  <table>
+    <tr><th>Data</th><th>On deletion</th></tr>
+    <tr><td>Sign-in account (Firebase Authentication)</td><td>Deleted</td></tr>
+    <tr><td>Account record: plan status, counters, settings</td><td>Deleted</td></tr>
+    <tr><td>Cloud report copies</td><td>Deleted</td></tr>
+    <tr><td>Purchase receipt records</td><td>Deleted</td></tr>
+    <tr><td>Reports on this device</td><td>Deleted (in-app deletion)</td></tr>
+    <tr><td>Free-trial ledger: SHA-256 hash of your email and trial counters</td><td>Kept, only to stop repeated free trials. Pseudonymous; it does not contain your email in readable form.</td></tr>
+  </table>
+  </div>
+
+  <div class="notice">
     <p>
-      If you have already uninstalled pHuse and want your cloud account erased, send an email from the
-      Google email address you used to sign in (or include your pHuse User ID) to
-      <a href="mailto:iletisim.kirmizialan@gmail.com?subject=pHuse%20Account%20Deletion%20Request">iletisim.kirmizialan@gmail.com</a>
-      with the subject <strong>"pHuse Account Deletion Request"</strong>. Verified requests are processed
-      within 7 business days.
+      <strong>Subscriptions are not cancelled by deletion.</strong> Cancel Pro in
+      <a href="https://play.google.com/store/account/subscriptions">Google Play subscriptions</a>.
+      Google Play keeps its own purchase records under Google's privacy policy.
     </p>
+  </div>
 
-    <h2>Delete Cloud Reports Only (Without Deleting Your Account)</h2>
-    <p>
-      If you turned on optional Cloud Report Sync and want to erase only your cloud-stored ABG reports
-      while keeping your account, go to <strong>Options &rarr; Cloud Report Sync</strong> and switch it
-      <strong>Off</strong>. All cloud-stored reports are deleted immediately.
-    </p>
-
-    <h2>What Data Is Deleted vs. Retained</h2>
-    <ul>
-      <li><strong>Deleted immediately:</strong> Your Firebase Authentication account, cloud user profile (quota &amp; subscription status document), all optional cloud-synced ABG reports, stored Google Play receipt verification records, and all locally saved on-device reports.</li>
-      <li><strong>Retained (Zero Personal Data):</strong> Only an irreversible one-way SHA-256 cryptographic hash of your free-trial counter is kept to prevent repeat free-trial resets. This hash cannot be reversed to reveal your email, name, or identity.</li>
-    </ul>
-
-    <div class="notice">
-      <strong>Active Subscriptions:</strong> Deleting your pHuse account does not automatically cancel an
-      active Google Play subscription. Please cancel any active plan separately at
-      <a href="https://play.google.com/store/account/subscriptions" target="_blank" rel="noopener noreferrer">Google Play Subscriptions</a>.
-    </div>
-
-    <footer>
-      Read our <a href="./privacy.html">Privacy Policy</a> · <a href="./terms.html">Terms of Service</a> · Support:
-      <a href="mailto:iletisim.kirmizialan@gmail.com">iletisim.kirmizialan@gmail.com</a>
-    </footer>
-  </main>
+  <footer>
+    <a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a> ·
+    <a href="mailto:iletisim.kirmizialan@gmail.com">iletisim.kirmizialan@gmail.com</a>
+  </footer>
+</main>
 </body>
 </html>

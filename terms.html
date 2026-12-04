@@ -1,233 +1,126 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Terms of Service — pHuse ABG Analyzer</title>
-  <style>
-    :root {
-      color-scheme: light dark;
-      --bg: #f6f8fa;
-      --card: #ffffff;
-      --border: #d8e1e8;
-      --text: #0f2b43;
-      --muted: #52677a;
-      --accent: #0f62fe;
-      --banner-bg: #eaf2ff;
-      --banner-text: #103260;
-      --warn-bg: #fff4e5;
-      --warn-text: #663c00;
-    }
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --bg: #0b141d;
-        --card: #12202d;
-        --border: #24384c;
-        --text: #eef4fa;
-        --muted: #9eb3c7;
-        --accent: #6ea8fe;
-        --banner-bg: #172b42;
-        --banner-text: #d7e7ff;
-        --warn-bg: #362511;
-        --warn-text: #ffd699;
-      }
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      padding: 32px 16px;
-      font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.65;
-    }
-    main {
-      max-width: 680px;
-      margin: 0 auto;
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 18px;
-      padding: 28px;
-    }
-    .back {
-      display: inline-block;
-      margin-bottom: 14px;
-      font-size: 13px;
-      color: var(--accent);
-      text-decoration: none;
-    }
-    h1 {
-      margin: 0 0 4px;
-      font-size: 26px;
-      letter-spacing: -0.02em;
-    }
-    .meta {
-      margin: 0 0 18px;
-      font-size: 13px;
-      color: var(--muted);
-    }
-    .banner {
-      background: var(--banner-bg);
-      color: var(--banner-text);
-      border-radius: 12px;
-      padding: 14px 16px;
-      font-size: 14px;
-      margin-bottom: 18px;
-    }
-    .notice {
-      background: var(--warn-bg);
-      color: var(--warn-text);
-      border-radius: 12px;
-      padding: 14px 16px;
-      font-size: 14px;
-      margin: 14px 0 18px;
-    }
-    h2 {
-      margin: 22px 0 8px;
-      font-size: 17px;
-      color: var(--accent);
-    }
-    p, li {
-      font-size: 14.5px;
-      color: var(--muted);
-    }
-    p { margin: 0 0 12px; }
-    ul {
-      padding-left: 20px;
-      margin: 8px 0 14px;
-    }
-    li { margin-bottom: 6px; }
-    strong { color: var(--text); }
-    a { color: var(--accent); }
-    footer {
-      margin-top: 24px;
-      padding-top: 16px;
-      border-top: 1px solid var(--border);
-      font-size: 12.5px;
-      color: var(--muted);
-    }
-  </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Terms of Service · pHuse</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <main>
-    <a class="back" href="./index.html">&larr; pHuse Legal &amp; Support</a>
-    <h1>Terms of Service</h1>
-    <p class="meta">pHuse ABG Analyzer (<code>com.phuse.abganalyzer</code>) · Developer: Kırmızı Alan Lab · Effective Date: December 2026</p>
+<main>
+  <div class="head"><a href="index.html">pHuse · Legal</a><span>Terms of Service</span></div>
 
-    <div class="banner">
-      By signing in to or using pHuse ABG Analyzer, you agree to these Terms of Service and our
-      <a href="./privacy.html">Privacy Policy</a>.
-    </div>
+  <h1>Terms of Service</h1>
+  <p class="dek">The agreement between you and the developer of pHuse ABG Analyzer.</p>
+  <p class="meta">App: pHuse ABG Analyzer (<code>com.phuse.abganalyzer</code>) · Effective 4 December 2026</p>
 
-    <h2>1. Educational Purpose &amp; Medical Disclaimer</h2>
-    <p>
-      <strong>pHuse ABG Analyzer</strong> is developed by <strong>Kırmızı Alan Lab</strong> strictly as an
-      educational acid-base reasoning calculator and clinical reference aid for healthcare professionals,
-      medical residents, and students. It is <strong>not</strong> a certified or regulated medical device.
-    </p>
-    <div class="notice">
-      <strong>Not Medical Advice:</strong> Calculations from the Boston Method engine, critical value
-      highlights, OCR extractions, and AI Assisted Analysis summaries must never replace independent clinical
-      judgment, institutional protocols, formal diagnosis, or patient treatment decisions. Always verify all
-      inputs and clinical findings independently.
-    </div>
-
-    <h2>2. Eligibility &amp; Accounts</h2>
-    <p>
-      You must be at least <strong>18 years old</strong> to use pHuse ABG Analyzer. Access requires signing
-      in with a valid Google account via Google Sign-In (OAuth). You are responsible for maintaining the
-      security of your device and Google account credentials.
-    </p>
-
-    <h2>3. Free Access, AI Trials &amp; pHuse Pro Subscriptions</h2>
+  <section class="summary">
+    <h2>Summary</h2>
     <ul>
-      <li>
-        <strong>Free Standard ABG Analysis:</strong> Unlimited Boston Method ABG calculations, on-device
-        Camera/Photo OCR scanning, and private on-device report history are provided free of charge with a
-        signed-in Google account.
-      </li>
-      <li>
-        <strong>Free AI Clinical Briefs:</strong> Each eligible account includes <strong>5 free AI Clinical
-        Briefs</strong>. Deleting your account does not reset the free trial allowance; an irreversible
-        one-way cryptographic hash is used solely to prevent repeat trial resets.
-      </li>
-      <li>
-        <strong>pHuse Pro Subscriptions:</strong> Ongoing AI Clinical Briefs require an active Monthly or
-        Annual <strong>pHuse Pro</strong> subscription purchased through Google Play Billing (subject to a
-        fair-use cap of 15 AI briefs per day).
-      </li>
-      <li>
-        <strong>Billing, Renewal &amp; Cancellation:</strong> Payments, renewals, price localization, and
-        refunds are handled exclusively by Google Play. Subscriptions renew automatically unless cancelled
-        through <a href="https://play.google.com/store/account/subscriptions" target="_blank" rel="noopener noreferrer">Google Play Subscriptions</a>
-        before the end of the current billing period. Deleting your pHuse account does not automatically
-        cancel an active Google Play subscription.
-      </li>
+      <li>pHuse is an educational reference for healthcare professionals and students, not a medical device.</li>
+      <li>You stay responsible for every clinical decision and for checking every value.</li>
+      <li>Do not enter patient identifiers.</li>
+      <li>Pro is a Google Play subscription that renews until you cancel it in Google Play.</li>
     </ul>
+  </section>
 
-    <h2>4. Privacy &amp; Prohibited Patient Identifiers</h2>
-    <p>
-      Camera and photo OCR processing runs locally on your device, and images are never uploaded to our
-      servers. ABG reports remain stored locally on your device by default unless you explicitly enable
-      optional Cloud Report Sync in Options.
-    </p>
-    <p>
-      <strong>No Patient-Identifiable Information (PHI/PII):</strong> You agree never to enter patient names,
-      dates of birth, national ID numbers, hospital record numbers, or any other personally identifiable
-      patient information into manual fields, OCR captures, or optional AI clinical context notes.
-    </p>
+  <h2><span class="n">1</span>Parties and acceptance</h2>
+  <p>
+    These terms are between you and <strong>Altuğ Kanbakan</strong>, trading as <strong>Kırmızı Alan Lab</strong>
+    (“we”). By signing in to or using pHuse you accept these terms and the
+    <a href="privacy.html">Privacy Policy</a>. If you do not accept them, do not use the app.
+  </p>
 
-    <h2>5. Acceptable Use &amp; Service Availability</h2>
+  <h2><span class="n">2</span>Educational use only</h2>
+  <div class="notice">
     <p>
-      You agree not to misuse pHuse ABG Analyzer, reverse engineer or redistribute the application, automate
-      bulk requests, or attempt to bypass authentication, App Check security verification, or daily AI usage
-      limits. Kırmızı Alan Lab reserves the right to modify, suspend, or temporarily limit optional AI
-      features for maintenance, security, or cost protection while keeping standard ABG calculations
-      available.
+      pHuse is not a medical device and is not certified or cleared by any regulator. It does not diagnose,
+      treat or monitor patients. Calculations, critical-value flags, text recognition results and AI briefs
+      can be wrong or incomplete. They support learning and reasoning; they do not replace clinical
+      judgment, institutional protocols or the laboratory report.
     </p>
+  </div>
+  <p>
+    You are responsible for checking every input and output and for every decision you make. Do not use
+    pHuse as the only basis for diagnosis or treatment.
+  </p>
 
-    <h2>6. Account &amp; Data Deletion</h2>
-    <p>
-      You may permanently delete your account and associated cloud and local data at any time directly inside
-      the app via <strong>Account &amp; Subscription &rarr; Delete Account &amp; All Data</strong>, or request
-      deletion via our <a href="./delete-account.html">Account &amp; Data Deletion page</a>.
-    </p>
+  <h2><span class="n">3</span>Who may use pHuse</h2>
+  <p>
+    You must be 18 or older. pHuse is intended for healthcare professionals and students in healthcare
+    education. You sign in with a Google account and are responsible for keeping your device and account
+    secure.
+  </p>
 
-    <h2>7. Intellectual Property</h2>
-    <p>
-      All software code, user interface design, clinical workflow logic, and pHuse branding are the
-      intellectual property of <strong>Kırmızı Alan Lab</strong>. You retain ownership of the anonymized
-      numeric entries you submit.
-    </p>
+  <h2><span class="n">4</span>Patient information</h2>
+  <p>
+    You must not enter names, dates of birth, national ID, record or hospital numbers or any other patient
+    identifier into the app, its photos or the AI note. You are solely responsible for any such information
+    you enter in breach of this rule.
+  </p>
 
-    <h2>8. Disclaimer of Warranties &amp; Limitation of Liability</h2>
-    <p>
-      pHuse ABG Analyzer is provided <strong>&ldquo;as is&rdquo;</strong> and <strong>&ldquo;as
-      available&rdquo;</strong> without warranties of any kind, whether express or implied, including
-      warranties of accuracy, merchantability, fitness for a particular clinical purpose, or uninterrupted
-      availability. To the maximum extent permitted by applicable law, <strong>Kırmızı Alan Lab</strong>
-      shall not be liable for any direct, indirect, incidental, special, or consequential damages arising
-      from your use of, or reliance on, any calculation, OCR extraction, or AI-generated output.
-    </p>
+  <h2><span class="n">5</span>Free use, AI briefs and Pro</h2>
+  <ul>
+    <li><strong>Free:</strong> ABG analysis, text recognition and on-device history are free with a signed-in account. Each Google account receives 5 free AI briefs once; deleting and re-creating the account does not reset them.</li>
+    <li><strong>Pro:</strong> a monthly or yearly subscription sold through Google Play that unlocks more AI briefs, up to a fair-use limit of 15 per day.</li>
+    <li><strong>Billing:</strong> prices, taxes, payment, renewal, cancellation and refunds are handled by Google Play under its terms. Subscriptions renew automatically until you cancel in <a href="https://play.google.com/store/account/subscriptions">Google Play subscriptions</a>. Deleting your pHuse account does not cancel a subscription.</li>
+    <li><strong>Changes:</strong> we may change free allowances, limits, features or prices for the future. Price changes to an active subscription follow Google Play's notice and consent rules.</li>
+  </ul>
 
-    <h2>9. Changes to These Terms</h2>
-    <p>
-      We may update these Terms of Service from time to time to reflect app updates, subscription terms, or
-      legal requirements. Continued use of the app after changes take effect constitutes acceptance of the
-      updated Terms.
-    </p>
+  <h2><span class="n">6</span>Acceptable use</h2>
+  <p>
+    Do not copy, modify, reverse engineer or redistribute the app; automate or bulk requests; bypass
+    sign-in, App Check or usage limits; or use pHuse unlawfully. We may suspend or end access that breaks
+    these terms, and we may change, limit or withdraw the AI feature for security, cost or maintenance
+    reasons.
+  </p>
 
-    <h2>10. Contact</h2>
-    <p>
-      For legal inquiries, privacy or deletion requests, or technical support, please contact
-      <strong>Kırmızı Alan Lab</strong> at
-      <a href="mailto:iletisim.kirmizialan@gmail.com">iletisim.kirmizialan@gmail.com</a>.
-    </p>
+  <h2><span class="n">7</span>Intellectual property</h2>
+  <p>
+    The software, design and pHuse name belong to Altuğ Kanbakan. You receive a personal, non-transferable
+    licence to use the app under these terms. AI briefs are generated by a third-party model and are
+    provided to you for your own educational use.
+  </p>
 
-    <footer>
-      &copy; 2026 Kırmızı Alan Lab · Read our <a href="./privacy.html">Privacy Policy</a> ·
-      <a href="./delete-account.html">Account &amp; Data Deletion</a>
-    </footer>
-  </main>
+  <h2><span class="n">8</span>No warranty</h2>
+  <p>
+    pHuse is provided “as is” and “as available”, without warranties of any kind, including accuracy,
+    fitness for a particular purpose or uninterrupted availability, to the extent the law allows.
+  </p>
+
+  <h2><span class="n">9</span>Limitation of liability</h2>
+  <p>
+    To the extent the law allows, we are not liable for indirect or consequential loss, or for any loss
+    arising from clinical decisions, patient outcomes or reliance on calculations, text recognition or AI
+    output. Our total liability is limited to the amount you paid for pHuse in the 12 months before the
+    claim. Nothing here limits liability for intent, gross negligence or anything else that cannot be
+    limited by law.
+  </p>
+
+  <h2><span class="n">10</span>Ending use</h2>
+  <p>
+    You can stop using pHuse and delete your account at any time (see
+    <a href="delete-account.html">Account &amp; Data Deletion</a>). Sections 2, 4 and 7–11 survive termination.
+  </p>
+
+  <h2><span class="n">11</span>Governing law</h2>
+  <p>
+    These terms are governed by the laws of the Republic of Türkiye. The courts and enforcement offices of
+    Ankara have jurisdiction. If you are a consumer, you keep the protection of the mandatory laws of your
+    country of residence and may use the consumer courts or arbitration committees available to you.
+  </p>
+
+  <h2><span class="n">12</span>Changes and contact</h2>
+  <p>
+    We may update these terms and will post the new version here with a new effective date. Continuing to
+    use pHuse after that date means you accept the update. Questions:
+    <a href="mailto:iletisim.kirmizialan@gmail.com">iletisim.kirmizialan@gmail.com</a>.
+  </p>
+
+  <footer>
+    © 2026 Altuğ Kanbakan · Kırmızı Alan Lab ·
+    <a href="privacy.html">Privacy Policy</a> · <a href="delete-account.html">Account &amp; Data Deletion</a>
+  </footer>
+</main>
 </body>
 </html>

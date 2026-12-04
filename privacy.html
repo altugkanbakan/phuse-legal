@@ -1,169 +1,154 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Privacy Policy — pHuse ABG Analyzer</title>
-  <style>
-    :root {
-      color-scheme: light dark;
-      --bg: #f6f8fa;
-      --card: #ffffff;
-      --border: #d8e1e8;
-      --text: #0f2b43;
-      --muted: #52677a;
-      --accent: #0f62fe;
-      --banner-bg: #eaf2ff;
-      --banner-text: #103260;
-    }
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --bg: #0b141d;
-        --card: #12202d;
-        --border: #24384c;
-        --text: #eef4fa;
-        --muted: #9eb3c7;
-        --accent: #6ea8fe;
-        --banner-bg: #172b42;
-        --banner-text: #d7e7ff;
-      }
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      padding: 32px 16px;
-      font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.65;
-    }
-    main {
-      max-width: 680px;
-      margin: 0 auto;
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 18px;
-      padding: 28px;
-    }
-    .back {
-      display: inline-block;
-      margin-bottom: 14px;
-      font-size: 13px;
-      color: var(--accent);
-      text-decoration: none;
-    }
-    h1 {
-      margin: 0 0 4px;
-      font-size: 26px;
-      letter-spacing: -0.02em;
-    }
-    .meta {
-      margin: 0 0 18px;
-      font-size: 13px;
-      color: var(--muted);
-    }
-    .banner {
-      background: var(--banner-bg);
-      color: var(--banner-text);
-      border-radius: 12px;
-      padding: 14px 16px;
-      font-size: 14px;
-      margin-bottom: 22px;
-    }
-    h2 {
-      margin: 22px 0 8px;
-      font-size: 17px;
-      color: var(--accent);
-    }
-    p {
-      margin: 0 0 12px;
-      font-size: 14.5px;
-      color: var(--muted);
-    }
-    p strong { color: var(--text); }
-    a { color: var(--accent); }
-    footer {
-      margin-top: 24px;
-      padding-top: 16px;
-      border-top: 1px solid var(--border);
-      font-size: 12.5px;
-      color: var(--muted);
-    }
-  </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy · pHuse</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <main>
-    <a class="back" href="./index.html">&larr; pHuse Legal &amp; Support</a>
-    <h1>Privacy Policy</h1>
-    <p class="meta">pHuse ABG Analyzer (<code>com.phuse.abganalyzer</code>) · Effective Date: December 2026</p>
+<main>
+  <div class="head"><a href="index.html">pHuse · Legal</a><span>Privacy Policy</span></div>
 
-    <div class="banner">
-      ABG reports stay on your device by default. Your name, email, and photo are never saved in our database.
-    </div>
+  <h1>Privacy Policy</h1>
+  <p class="dek">What pHuse ABG Analyzer collects, why, where it goes and how to remove it.</p>
+  <p class="meta">App: pHuse ABG Analyzer (<code>com.phuse.abganalyzer</code>) · Effective 4 December 2026</p>
 
-    <h2>1. Contact</h2>
-    <p>
-      pHuse ABG Analyzer is developed by Kırmızı Alan Lab. For privacy questions or data requests, email
-      <a href="mailto:iletisim.kirmizialan@gmail.com">iletisim.kirmizialan@gmail.com</a>.
-    </p>
+  <section class="summary">
+    <h2>Summary</h2>
+    <ul>
+      <li>Blood gas reports are stored on your phone. Cloud backup is off unless you turn it on.</li>
+      <li>Report photos are read on the device and never uploaded. Camera photos are deleted once read.</li>
+      <li>AI briefs send the numeric values and your short note to Google's Gemini API. Never enter patient identifiers.</li>
+      <li>No ads, no analytics, no tracking across apps.</li>
+      <li>You can delete your account and data from inside the app at any time.</li>
+    </ul>
+  </section>
 
-    <h2>2. Data &amp; Storage</h2>
-    <p>
-      <strong>On-Device Reports (Default):</strong> Entered blood gas values, Boston Method calculations,
-      and optional AI summaries stay in private storage on your device. Camera and OCR images are processed
-      locally on-device and are never uploaded to our servers.
-    </p>
-    <p>
-      <strong>Optional Cloud Sync (Off by Default):</strong> Only if you explicitly turn Cloud Report Sync
-      on in Options are anonymized numeric ABG results saved to our cloud database for multi-device access.
-      Turning Cloud Sync off immediately deletes all cloud-stored report copies.
-    </p>
-    <p>
-      <strong>Account &amp; Trial Tracking:</strong> Sign-in uses Google via Firebase Authentication. Your
-      name, email address, and profile photo are not saved in our cloud database. We store only an anonymous
-      user ID, subscription status and free AI counters (5 free AI briefs), and an irreversible one-way
-      account hash to prevent repeat free-trial resets.
-    </p>
-    <p>
-      <strong>Optional AI Analysis:</strong> When you request an AI clinical brief, only anonymized numeric
-      ABG parameters and your brief clinical note are sent securely to generate an educational summary.
-      Never enter patient names, medical record numbers, or other personally identifiable information.
-    </p>
-    <p>
-      <strong>Subscriptions &amp; Payments:</strong> Pro subscriptions are processed exclusively by Google
-      Play Billing. pHuse never collects or stores your payment card or billing address; only purchase
-      verification tokens are used to sync your active plan.
-    </p>
+  <h2><span class="n">1</span>Who is responsible</h2>
+  <p>
+    The data controller is <strong>Altuğ Kanbakan</strong>, trading as <strong>Kırmızı Alan Lab</strong>,
+    Ankara, Türkiye. Contact: <a href="mailto:iletisim.kirmizialan@gmail.com">iletisim.kirmizialan@gmail.com</a>.
+  </p>
 
-    <h2>3. No Ads or Cross-App Tracking</h2>
-    <p>
-      pHuse does not include advertising SDKs or cross-app trackers. Only standard app security verification
-      (Firebase App Check) and daily AI rate limits are used.
-    </p>
+  <h2><span class="n">2</span>What we process</h2>
+  <div class="scroll">
+  <table>
+    <tr><th>Data</th><th>Where it is kept</th><th>Purpose · legal basis</th></tr>
+    <tr>
+      <td>Google account sign-in (email, name, profile photo, user ID)</td>
+      <td>Firebase Authentication (Google). Name, email and photo are not copied to our database.</td>
+      <td>Sign-in and account security · contract</td>
+    </tr>
+    <tr>
+      <td>Account record: user ID, plan and renewal status, counts of analyses and AI briefs, cloud backup setting, timestamps</td>
+      <td>Cloud Firestore (Google)</td>
+      <td>Running the free allowance and Pro plan · contract</td>
+    </tr>
+    <tr>
+      <td>Free-trial ledger: a SHA-256 hash of your email address and the trial counters</td>
+      <td>Cloud Firestore (Google)</td>
+      <td>Stopping repeated free trials · legitimate interest</td>
+    </tr>
+    <tr>
+      <td>Blood gas values, calculated results and saved AI briefs</td>
+      <td>Your device. A copy goes to Cloud Firestore only if you turn on Cloud Report Sync.</td>
+      <td>Report history · contract; cloud copy · consent</td>
+    </tr>
+    <tr>
+      <td>Photos of blood gas printouts</td>
+      <td>Read on the device with Google ML Kit text recognition. A camera photo stays in the app's private cache until it is read, then is deleted; gallery photos are not copied.</td>
+      <td>Filling in the entry form · contract</td>
+    </tr>
+    <tr>
+      <td>AI request: numeric values, calculated results and your clinical note (max. 300 characters)</td>
+      <td>Sent to Google's Gemini API through Firebase AI Logic; the answer is shown and saved on your device</td>
+      <td>AI brief you asked for · contract</td>
+    </tr>
+    <tr>
+      <td>Purchase tokens and receipt verification records</td>
+      <td>Cloud Firestore (Google); payment itself is handled by Google Play</td>
+      <td>Activating and renewing Pro · contract, legal obligations</td>
+    </tr>
+    <tr>
+      <td>App integrity signals</td>
+      <td>Firebase App Check (Google)</td>
+      <td>Blocking automated abuse of the service · legitimate interest</td>
+    </tr>
+    <tr>
+      <td>Server logs: user ID and purchase reference when a purchase is checked</td>
+      <td>Google Cloud Logging</td>
+      <td>Security and troubleshooting · legitimate interest</td>
+    </tr>
+  </table>
+  </div>
+  <p>
+    We do not collect your payment card, location, contacts or advertising ID, and the app contains no
+    advertising or analytics SDKs.
+  </p>
 
-    <h2>4. Retention &amp; Deletion</h2>
-    <p>
-      Local reports remain on your device until you clear them or uninstall the app. Cloud-synced reports
-      are erased immediately when you turn Cloud Sync off or delete your account.
-    </p>
-    <p>
-      You can permanently delete your account and associated data anytime in the app via
-      <strong>Account &amp; Subscription &rarr; Delete Account &amp; All Data</strong>, or follow our
-      <a href="./delete-account.html">Account &amp; Data Deletion page</a>. Active subscriptions must be
-      cancelled separately in Google Play.
-    </p>
+  <h2><span class="n">3</span>Patient information</h2>
+  <p>
+    pHuse is built to work without patient identity. Do not enter names, dates of birth, national ID,
+    record or hospital numbers, or any other identifier in the form, the photos or the AI note. Crop or
+    cover identifiers on printouts before taking a photo. If you enter such information, you do so as the
+    responsible party under the rules that apply to you and your institution.
+  </p>
 
-    <h2>5. Your Controls</h2>
-    <p>
-      You can export reports as JSON, disable Cloud Sync, or permanently delete your account directly inside
-      the app. For additional help, email <a href="mailto:iletisim.kirmizialan@gmail.com">iletisim.kirmizialan@gmail.com</a>.
-    </p>
+  <h2><span class="n">4</span>Service providers and transfers</h2>
+  <p>
+    Authentication, database, AI processing, integrity checks and billing are provided by Google
+    (Firebase, Gemini API, Google Play). Google acts as our processor and may store or process data on
+    servers outside Türkiye, including in the European Union and the United States. These transfers rely on
+    Google's data processing terms and standard contractual clauses. pHuse uses the paid Gemini API tier;
+    under Google's terms for that tier, prompts and responses are not used to train Google's models.
+    The on-device text recognition library (ML Kit) may send Google technical usage and performance
+    metrics; it does not send the photo or the recognised text.
+  </p>
+  <p>We do not sell data and do not share it with anyone else, except where the law requires it.</p>
 
-    <footer>
-      Medical Disclaimer: pHuse ABG Analyzer is an educational and clinical reference tool for healthcare
-      professionals and does not replace independent clinical judgment or formal medical diagnosis. ·
-      <a href="./terms.html">Terms of Service</a> · <a href="./delete-account.html">Account &amp; Data Deletion</a>
-    </footer>
-  </main>
+  <h2><span class="n">5</span>How long we keep it</h2>
+  <ul>
+    <li><strong>On-device reports:</strong> until you delete them, delete your account or uninstall the app.</li>
+    <li><strong>Cloud report copies:</strong> until you turn Cloud Report Sync off or delete your account; both delete them immediately.</li>
+    <li><strong>Account record and receipts:</strong> until you delete your account.</li>
+    <li><strong>Server logs:</strong> deleted automatically by Google Cloud Logging, 30 days by default.</li>
+    <li><strong>Free-trial ledger:</strong> kept after account deletion, for as long as the service runs, only to stop repeated free trials. It holds a hash, not your email, but it is pseudonymous data, not anonymous data.</li>
+    <li><strong>AI requests:</strong> we do not store them on our servers. Google may keep them for a limited period to detect abuse, as its terms allow.</li>
+  </ul>
+
+  <h2><span class="n">6</span>Your rights</h2>
+  <p>
+    Under the Turkish Personal Data Protection Law (KVKK, Article 11) and, where it applies, the EU General
+    Data Protection Regulation, you can ask to access, correct, delete or export your data, to restrict or
+    object to its processing, and to withdraw consent at any time. Email us; we answer within 30 days.
+    You may also complain to the Turkish Personal Data Protection Authority (KVKK) or your local data
+    protection authority.
+  </p>
+  <p>
+    Account deletion steps are on the <a href="delete-account.html">Account &amp; Data Deletion</a> page.
+  </p>
+
+  <h2><span class="n">7</span>Age</h2>
+  <p>pHuse is for adults (18+) in healthcare or healthcare education. It is not directed at children.</p>
+
+  <h2><span class="n">8</span>Security</h2>
+  <p>
+    Data travels over encrypted connections. Database access rules allow each account to read only its own
+    records, and Firebase App Check screens requests for automated abuse. No system is perfectly secure; we will inform
+    you and the authorities of a breach as the law requires.
+  </p>
+
+  <h2><span class="n">9</span>Changes</h2>
+  <p>
+    We will post changes on this page with a new effective date. If a change materially affects how your
+    data is used, we will ask for your consent where the law requires it.
+  </p>
+
+  <footer>
+    pHuse is an educational reference, not a medical device. ·
+    <a href="terms.html">Terms of Service</a> · <a href="delete-account.html">Account &amp; Data Deletion</a>
+  </footer>
+</main>
 </body>
 </html>
